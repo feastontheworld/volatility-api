@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sentence-transformers
+scikit-learn==1.6.1
+lightgbm
+xgboost
+numpy
+joblib
+pydantic
